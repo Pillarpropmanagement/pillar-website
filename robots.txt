@@ -1,3 +1,32 @@
+# Search engines and AI search crawlers are welcome
+User-agent: Googlebot
+Allow: /
+Disallow: /thanks.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /thanks.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /thanks.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /thanks.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /thanks.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /thanks.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /thanks.html
+
 User-agent: *
 Allow: /
 Disallow: /thanks.html
