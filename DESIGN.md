@@ -20,8 +20,8 @@ colors:
 typography:
   serif: Newsreader (self-hosted in /fonts), fallback Iowan Old Style, Georgia
   sans: Instrument Sans (self-hosted in /fonts), fallback system sans
-  h1: { font: serif, size: "clamp(2.6rem, 6vw, 4.6rem)", weight: 400, lineHeight: 1.02, letterSpacing: "-0.025em", maxWidth: 13ch, desktop size up to 5.4rem }
-  h2: { font: serif, size: "clamp(2.1rem, 4vw, 3.3rem)", weight: 400, lineHeight: 1.06, letterSpacing: "-0.025em", maxWidth: 22ch }
+  h1: { font: serif, size: "clamp(2.6rem, 6vw, 4.6rem)", weight: 500, lineHeight: 1.08, letterSpacing: "-0.02em", maxWidth: 17ch }
+  h2: { font: serif, size: "clamp(2rem, 3.6vw, 2.9rem)", weight: 500, lineHeight: 1.08, letterSpacing: "-0.02em", maxWidth: 22ch }
   h3: { font: serif, size: 1.35rem, weight: 500, lineHeight: 1.2 }
   body: { font: sans, size: 17px, lineHeight: 1.6 }
   lead: { font: sans, size: "1.1-1.25rem", maxWidth: 54-58ch, color: muted }
@@ -38,20 +38,19 @@ spacing:
 
 components:
   header: sticky, translucent green-deep with blur, brass hairline bottom border, logo + serif brand name in brass small caps
-  hero: warm paper background, two columns (copy left, real property photo right, 28px radius), italic brass-dark place line, large light serif headline, trust facts as a three-column stat row with hairline dividers, one load-in animation (respect reduced motion)
-  button-primary-on-light: green fill, white text, pill, darkens to green-deep on hover
-  button-primary-on-dark: brass fill, green-deep text, pill, 14px 26px padding, darkens to brass-light on hover, scales to .97 on press
+  hero: green to green-deep gradient, white text, italic brass place line, one load-in animation (respect reduced motion)
+  button-primary: brass fill, green-deep text, pill, 14px 26px padding, darkens to brass-light on hover, scales to .97 on press
   button-ghost: transparent, white text, 45% white border (on dark only)
   button-outline: transparent, green text and border, fills green on hover (on light)
   text-link: green, brass underline 2px offset .3em
   service-list: two-column rows divided by hairlines (not boxed cards)
-  rental-card: photo on top, light serif price, white surface, 1px hairline border, 22px radius, shadow only on hover
+  rental-card: photo on top, serif price, white surface, 14px radius
   faq: details/summary rows, serif question, hairline dividers
   review: serif quote, CSS-drawn stars
   footer: green-deep, white serif headings, "Areas we serve" town links
 
 rules:
-  - One accent color (brass) plus the brand green for actions on light backgrounds. Never add a second bright color.
+  - One accent color (brass). Never add a second bright color.
   - Headings are always the serif; everything you read at length is the sans.
   - No uppercase letter-spaced "eyebrow" labels above headings. Use the italic serif place line instead.
   - No colored stripe borders on one side of a box.
