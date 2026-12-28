@@ -7,3 +7,10 @@
 # matching rules, so they can loop. Keep googlefa81c31fd1add7b4.html at the root.
 [build.processing.html]
   pretty_urls = true
+
+# Old site's home address, still known to Google.
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+  force = true
