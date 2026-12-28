@@ -1,2 +1,9 @@
 [build]
   publish = "."
+
+# Each page lives in its own folder (e.g. /lenox/index.html) so it is served at /lenox/.
+# With pretty URLs on, Netlify sends old addresses like /lenox.html to /lenox/ with a 301.
+# Do not add .html redirect rules here: Netlify ignores trailing slashes and .html when
+# matching rules, so they can loop. Keep googlefa81c31fd1add7b4.html at the root.
+[build.processing.html]
+  pretty_urls = true
