@@ -185,9 +185,10 @@ p { margin: 0 0 16px; text-wrap: pretty; }
 .contact-form .btn { justify-self: start; margin-top: 4px; }
 
 /* Steps (Home Watch) */
-.steps { list-style: none; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 40px; }
+.steps { list-style: none; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px 40px; }
 .steps li { padding: 26px 0 0; border-top: 1px solid var(--green); }
 .steps p { color: var(--muted); margin: 0; }
+.steps-note { color: var(--muted); margin: 36px 0 0; }
 .step-num { display: block; font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--brass-dark); margin-bottom: 10px; }
 
 /* FAQ */
